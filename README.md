@@ -51,7 +51,7 @@ I enjoy building Minecraft-related projects and software that is simple, useful 
 
 ## `contact`
 
-💬 **Discord:** `.anhtudonhungcodon`  
+💬 **Discord:** `qk.rw`  
 ☁️ **CloudMC:** [discord.gg/cloudmcvn](https://discord.gg/cloudmcvn)  
 🐈 **GitHub:** [@oCloud123](https://github.com/oCloud123)
 
