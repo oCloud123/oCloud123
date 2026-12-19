@@ -30,7 +30,7 @@ name        : oCloud (Tran Quoc Khanh)
 role        : Developer
 stack       : Java, Node.js
 projects    : CloudMC, oCloudTaiXiu
-discord     : .anhtudonhungcodon
+discord     : qk.rw
 ```
 
 I enjoy building Minecraft-related projects and software that is simple, useful and reliable.
